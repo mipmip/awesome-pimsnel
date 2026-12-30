@@ -25,6 +25,7 @@ Vim is geweldig. Ik woon in Vim, zoals ik woon in een roman, alleen dan elke dag
 - [Linux Torvalds](https://github.com/torvalds) - Maker van Linux and Git
 - [Yukihiro Matsumoto](https://github.com/matz) - Maker van Ruby
 - [Ton Roosendaal](https://en.wikipedia.org/wiki/Ton_Roosendaal) - Maker van Blender
+- [Mitchell Hashimoto](https://mitchellh.com) - Maker van Vagrant, Terraform, Ghostty en zoveel meer 
 
 ## Interessante GitHub accounts
 
